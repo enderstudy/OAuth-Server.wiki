@@ -2,9 +2,9 @@ First thing to note about this project - is that it's build on Dotnet Core 3.0, 
 
 * Clone the repo
 * Open the solution file in either Rider or Visual Studio
-  * If you're on Rider, create a run config for dotnet watch by doing to Run/Debug Configurations > New > Native Executable;
-EXE Path: `/path/to/your/dotnet/core/installation` (if you've run the official Dotnet Core SDK script from MS you'll find it at `/opt/dotnet/dotnet`, use the following settings;
+  * If you're on Rider, create a run config for dotnet watch by doing to Run/Debug Configurations > New > Native Executable, use the following settings;
 ```
+EXE Path: `/path/to/your/dotnet/core/installation` (if you've run the official Dotnet Core SDK script from MS you'll find it at `/opt/dotnet/dotnet`
 Program arguments: `watch run`
 Working Directory: `/path/to/your/project/clone/EnderstudyOAuthServer`
 Environment variables: `ASPNETCORE_ENVIRONMENT=Development`
